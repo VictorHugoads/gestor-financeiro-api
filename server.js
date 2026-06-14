@@ -241,7 +241,7 @@ app.get('/resumo-categorias', async (req, res) => {
   }
 });
 
-// Debug
+// Rota de debug usada apenas durante o desenvolvimento
 app.get('/debug', async (req, res) => {
   try {
     const collections = await mongoose.connection.db.listCollections().toArray();
